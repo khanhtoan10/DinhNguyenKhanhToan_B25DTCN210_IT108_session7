@@ -1,0 +1,28 @@
+
+QUY TRÌNH CÀI ĐẶT VÀ GỠ BỎ PHẦN MỀM TRÊN WINDOWS
+Bước 1: Tải phần mềm từ Internet
+- Mở trình duyệt web (Chrome, Edge…)
+- Truy cập trang chính thức:
+https://notepad-plus-plus.org/downloads/
+- Chọn phiên bản mới nhất nhấn Download
+- Tệp tải về có định dạng .exe
+
+Bước 2: Cài đặt phần mềm từ tệp .exe
+- Mở thư mục Downloads nhấp đúp vào tệp .exe
+- Chọn Yes khi có thông báo từ Windows
+- Trình cài đặt xuất hiện:
+- Chọn ngôn ngữ OK
+- Nhấn Next liên tục chọn thư mục cài đặt Install
+- Sau khi cài xong nhấn Finish để khởi động phần mềm
+
+Bước 3: Kiểm tra phần mềm đã cài
+- Mở Start Menu gõ “Notepad++” nhấn Enter để mở phần mềm
+- Kiểm tra giao diện chức năng hoạt động bình thường
+
+Bước 4: Gỡ bỏ phần mềm qua “Apps & Features”
+- Mở Start Menu gõ Settings Enter.
+- Chọn mục Apps vào Installed apps hoặc Apps & Features.
+- Tìm Notepad++ trong danh sách.
+- Nhấn vào biểu tượng ba chấm chọn Uninstall.
+- Xác nhận lần nữa trình gỡ cài đặt xuất hiện.
+- Nhấn Uninstall chờ quá trình hoàn tất.
